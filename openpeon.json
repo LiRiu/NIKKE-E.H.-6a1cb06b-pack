@@ -1,0 +1,108 @@
+{
+  "cesp_version": "1.0",
+  "name": "nikke-e.h.-6a1cb06b-pack",
+  "display_name": "Sound pack of NIKKE-E.H.-6a1cb06b",
+  "version": "1.0.0",
+  "categories": {
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/46.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/67.mp3",
+          "label": ""
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/11.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/23.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/27.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/64.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/82.mp3",
+          "label": ""
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/25.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/28.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/58.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/61.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/77.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/9.mp3",
+          "label": ""
+        }
+      ]
+    },
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/30.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/72.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/74.mp3",
+          "label": ""
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/41.mp3",
+          "label": ""
+        },
+        {
+          "file": "sounds/65.mp3",
+          "label": ""
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/49.mp3",
+          "label": ""
+        }
+      ]
+    }
+  }
+}
